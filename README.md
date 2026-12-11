@@ -13,7 +13,7 @@ Fourth-year Computer Science and Engineering student at **FINKI** focused on **f
 | Project | Tech | |
 | :--- | :--- | :--- |
 | **Book Library** — full-stack library app with JWT auth, automated tests and a CI/CD pipeline | Spring Boot, Spring Security, PostgreSQL, React + TypeScript, JUnit, Testcontainers, Docker, GitHub Actions, Kubernetes | [Repo](https://github.com/ivosokoloski/book-library) |
-| **Cenoskop** *(in progress)* — compares a fiscal receipt with the official daily prices of Macedonian supermarkets | Spring Boot, Spring AI, PostgreSQL + pgvector, React + TypeScript, Testcontainers, Docker, GitHub Actions, Azure | [Repo](https://github.com/ivosokoloski/cenoskop) |
+| **Cenoskop**  — compares a fiscal receipt with the official daily prices of Macedonian supermarkets | Spring Boot, Spring AI, PostgreSQL + pgvector, React + TypeScript, Testcontainers, Docker, GitHub Actions, Azure | [Repo](https://github.com/ivosokoloski/cenoskop) |
 | **Sportiva Base** — team project: map of sports centers in Prilep with reviews and reservations | React, Leaflet, Django REST, PostgreSQL | [Repo](https://github.com/ivosokoloski/sportiva-base) |
 | **CarsApp** — MVC web app with role-based access and OTP login | Spring Boot MVC, Thymeleaf, Spring Security, PostgreSQL | [Repo](https://github.com/ivosokoloski/CarsApp) |
 | **Data Science Exercises** — data preparation, supervised and unsupervised learning, neural networks | Python, scikit-learn, PyTorch, Pandas | [Repo](https://github.com/ivosokoloski/DataScienceExercises) |
